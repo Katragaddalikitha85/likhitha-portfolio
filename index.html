@@ -1,0 +1,501 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of a Supply Chain and Data Analytics professional specializing in Python, SQL, Power BI and AI.">
+  <title>Likitha Katragadda | Supply Chain & Data Analytics</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f7f9fc;
+      color: #182438;
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1100px, 90%);
+      margin: auto;
+    }
+
+    header {
+      background: #ffffff;
+      border-bottom: 1px solid #e5eaf1;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav {
+      min-height: 72px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 21px;
+      font-weight: 800;
+      color: #173b68;
+    }
+
+    nav ul {
+      display: flex;
+      gap: 25px;
+      list-style: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      color: #2878d0;
+    }
+
+    .hero {
+      background: linear-gradient(120deg, #102c4d, #205b91);
+      color: white;
+      padding: 105px 0;
+    }
+
+    .hero-content {
+      max-width: 780px;
+    }
+
+    .eyebrow {
+      color: #9fd0ff;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-size: 13px;
+    }
+
+    h1 {
+      font-size: clamp(38px, 6vw, 60px);
+      line-height: 1.15;
+      margin: 20px 0;
+    }
+
+    .hero p {
+      color: #e0eaf5;
+      font-size: 18px;
+      max-width: 700px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 7px;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .btn-primary {
+      background: #ffffff;
+      color: #173b68;
+    }
+
+    .btn-outline {
+      border: 1px solid #ffffff;
+      color: white;
+    }
+
+    section {
+      padding: 75px 0;
+    }
+
+    .section-heading {
+      font-size: 31px;
+      color: #173b68;
+      margin-bottom: 12px;
+    }
+
+    .section-intro {
+      color: #68778a;
+      margin-bottom: 30px;
+      max-width: 720px;
+    }
+
+    .about-box {
+      background: white;
+      border: 1px solid #e5eaf1;
+      border-radius: 12px;
+      padding: 30px;
+      box-shadow: 0 5px 20px rgba(20, 50, 80, 0.04);
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .skill-card, .project-card, .education-card {
+      background: white;
+      padding: 24px;
+      border: 1px solid #e5eaf1;
+      border-radius: 12px;
+    }
+
+    .skill-card h3, .project-card h3 {
+      color: #173b68;
+      margin-bottom: 12px;
+    }
+
+    .skill-card p, .project-card p {
+      color: #68778a;
+      font-size: 14px;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 22px;
+    }
+
+    .project-card {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .project-label {
+      color: #2878d0;
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 10px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 18px 0;
+    }
+
+    .tags span {
+      background: #edf4fb;
+      color: #245783;
+      padding: 5px 10px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .project-link {
+      color: #1767b3;
+      font-weight: 700;
+      font-size: 14px;
+      margin-top: auto;
+    }
+
+    .education-card {
+      margin-bottom: 16px;
+    }
+
+    .education-card h3 {
+      color: #173b68;
+    }
+
+    .education-card p {
+      color: #68778a;
+    }
+
+    .contact {
+      background: #102c4d;
+      color: white;
+      text-align: center;
+    }
+
+    .contact .section-heading {
+      color: white;
+    }
+
+    .contact p {
+      color: #d8e5f2;
+      margin-bottom: 25px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 22px;
+      color: #718096;
+      font-size: 13px;
+      background: #ffffff;
+    }
+
+    @media (max-width: 650px) {
+      nav {
+        padding: 15px 0;
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      nav ul {
+        gap: 14px;
+        flex-wrap: wrap;
+      }
+
+      .hero {
+        padding: 75px 0;
+      }
+
+      section {
+        padding: 55px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container">
+      <nav>
+        <a class="logo" href="#home">LK.</a>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <div class="eyebrow">Welcome to my portfolio</div>
+          <h1>Hi, I'm Likitha Katragadda.</h1>
+          <p>
+            Supply Chain & Data Analytics Professional
+            passionate about transforming complex data into
+            actionable business insights through analytics,
+            technology, and AI.
+          </p>
+
+          <div class="buttons">
+            <a class="btn btn-primary" href="#projects">Explore My Projects</a>
+            <a class="btn btn-outline" href="#contact">Get In Touch</a>
+            <a href="assets/Likhitha_Katragadda_Resume.pdf" class="btn btn-primary" download>
+    Download Resume
+</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2 class="section-heading">About Me</h2>
+        <p class="section-intro">
+          A little about my background and professional interests.
+        </p>
+
+        <div class="about-box">
+          <p>
+            I am a Master's graduate in Engineering with a
+            specialization in Artificial Intelligence from the
+            University of Cincinnati.
+          </p>
+          <br>
+          <p>
+            My interests include supply chain analytics, logistics,
+            business intelligence, data visualization, and
+            artificial intelligence. I enjoy using Python, SQL,
+            and Power BI to analyze data, identify trends, and
+            support better business decisions.
+          </p>
+          <br>
+          <p>
+            I am interested in opportunities where I can combine
+            analytical thinking, technology, and problem-solving
+            to create measurable business value.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <h2 class="section-heading">Technical Skills</h2>
+        <p class="section-intro">
+          Technologies and tools I work with.
+        </p>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>Data Analytics</h3>
+            <p>Python, SQL, Pandas, NumPy, Excel</p>
+          </div>
+
+          <div class="skill-card">
+            <h3>Business Intelligence</h3>
+            <p>Power BI, Tableau, Data Visualization, Reporting</p>
+          </div>
+
+          <div class="skill-card">
+            <h3>Supply Chain Analytics</h3>
+            <p>Logistics Analytics, Delivery Performance, KPI Monitoring, Risk Analysis</p>
+          </div>
+
+          <div class="skill-card">
+            <h3>AI & Machine Learning</h3>
+            <p>Scikit-learn, Random Forest, Generative AI, RAG, Ollama</p>
+          </div>
+
+          <div class="skill-card">
+            <h3>Databases & Cloud</h3>
+            <p>SQLite, SQL Server, Snowflake, AWS</p>
+          </div>
+
+          <div class="skill-card">
+            <h3>Development Tools</h3>
+            <p>Git, GitHub, VS Code, Streamlit, REST APIs</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <h2 class="section-heading">Featured Projects</h2>
+        <p class="section-intro">
+          Practical projects demonstrating analytics,
+          problem-solving, and technology.
+        </p>
+
+        <div class="projects-grid">
+          <div class="project-card">
+            <div class="project-label">Featured Project</div>
+            <h3>AI-Powered Supply Chain Control Tower</h3>
+            <p>
+              Developed an interactive analytics dashboard to
+              monitor supply chain performance, analyze delivery
+              risks, compare markets and shipping modes, and
+              generate AI-assisted insights.
+            </p>
+
+            <div class="tags">
+              <span>Python</span>
+              <span>SQL</span>
+              <span>Streamlit</span>
+              <span>Machine Learning</span>
+              <span>Ollama</span>
+            </div>
+
+            <a class="project-link"
+               href="https://ai-supply-chain-control-tower.streamlit.app/"
+               target="_blank" rel="noopener">
+              View Live Dashboard →
+            </a>
+
+            <br>
+
+            <a class="project-link"
+               href="https://github.com/Katragaddalikitha85/AI-Supply-Chain-Control-Tower"
+               target="_blank" rel="noopener">
+              View Source Code →
+            </a>
+          </div>
+
+          <div class="project-card">
+            <div class="project-label">AI & Analytics</div>
+            <h3>Additional Analytics Projects</h3>
+            <p>
+              Explore my GitHub profile for additional technical
+              projects involving data analysis, programming,
+              machine learning, and artificial intelligence.
+            </p>
+
+            <div class="tags">
+              <span>Python</span>
+              <span>Data Analysis</span>
+              <span>AI</span>
+            </div>
+
+            <a class="project-link"
+               href="https://github.com/Katragaddalikitha85"
+               target="_blank" rel="noopener">
+              Explore GitHub →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="container">
+        <h2 class="section-heading">Education</h2>
+
+        <div class="education-card">
+          <h3>Master's Degree – Engineering</h3>
+          <p>University of Cincinnati</p>
+          <p>Specialization: Artificial Intelligence</p>
+          <p>GPA: 3.9 / 4.0</p>
+        </div>
+
+        <div class="education-card">
+          <h3>Bachelor of Technology – Computer Science</h3>
+          <p>SRM University, Andhra Pradesh</p>
+          <p>2018 – 2022</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2 class="section-heading">Let's Connect</h2>
+        <p>
+          I am open to discussing opportunities in Supply Chain
+          Analytics, Data Analytics, and related technology roles.
+        </p>
+
+        <div class="buttons" style="justify-content:center;">
+          <a class="btn btn-primary"
+             href="https://github.com/Katragaddalikitha85"
+             target="_blank" rel="noopener">
+            GitHub Profile
+          </a>
+
+          <a class="btn btn-outline"
+             href="https://www.linkedin.com/"
+             target="_blank" rel="noopener">
+            LinkedIn
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Likitha Katragadda. All rights reserved.
+  </footer>
+
+</body>
+</html>
